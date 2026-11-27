@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentorship | SkillBridge Naija</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body class="mentors-page">
+
+    <!-- NAVIGATION BAR -->
+    <header class="mentors-header">
+        <div class="mentors-container nav-content">
+
+            <a href="../index.html" class="brand">
+                SkillBridge<span>Naija.</span>
+            </a>
+
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="Learn.html">Learn Skills</a>
+                <a href="Mentors.html" class="active">Mentors</a>
+                <a href="Jobs.html">Jobs</a>
+                <a href="Stories.html">Success Stories</a>
+                <a href="Dashboard.html">Dashboard</a>
+                <a href="Login.html">Login</a>
+            </nav>
+
+            <a href="Signup.html" class="nav-button">
+                Get Started
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="mentor-hero">
+
+        <div class="mentors-container">
+
+            <span class="section-label">GROW WITH GUIDANCE</span>
+
+            <h1>
+                Learn From People<br>
+                Who Have <span>Been There.</span>
+            </h1>
+
+            <p>
+                You don't have to figure everything out alone.
+                Connect with mentorship organisations and experienced
+                professionals who can guide your digital career journey.
+            </p>
+
+            <a href="#organisations" class="mentor-main-button">
+                Explore Mentors →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY MENTORSHIP -->
+    <section class="mentor-benefits">
+
+        <div class="mentors-container">
+
+            <h2>Why Mentorship Matters</h2>
+
+            <div class="benefit-grid">
+
+                <div class="benefit-card">
+                    <h3>Expert Guidance</h3>
+                    <p>
+                        Learn from people with practical knowledge
+                        and experience.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h3>Career Direction</h3>
+                    <p>
+                        Get advice on choosing skills and building
+                        your professional career.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h3>More Opportunities</h3>
+                    <p>
+                        Discover ways to improve your skills and
+                        prepare for employment.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENTORSHIP ORGANISATIONS -->
+    <section class="mentor-organisations" id="organisations">
+
+        <div class="mentors-container">
+
+            <span class="section-label">OUR MENTORSHIP NETWORK</span>
+
+            <h2>Mentorship Organisations</h2>
+
+            <p class="section-description">
+                Discover organisations and programmes that support
+                young people through mentorship and development.
+            </p>
+
+
+            <div class="organisation-grid">
+
+                <!-- SARA FOUNDATION -->
+
+                <div class="organisation-card">
+
+                    <div class="organisation-logo">
+
+                        <img
+                            src="../IMAGES/sara-logo.png"
+                            alt="Sara Foundation Logo">
+
+                    </div>
+
+                    <h3>Sara Foundation</h3>
+
+                    <span class="organisation-tag">
+                        CAP Cohort Africa
+                    </span>
+
+                    <p>
+                        Sara Foundation is featured as a mentorship
+                        organisation on SkillBridge Naija.
+                        Explore its mentorship and youth development
+                        opportunities.
+                    </p>
+
+                    <a
+                        href="https://www.sarafoundationafrica.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="organisation-button">
+
+                        Explore Organisation →
+
+                    </a>
+
+                </div>
+
+
+                <!-- DIGITAL CAREER MENTORSHIP -->
+
+                <div class="organisation-card">
+
+                    <div class="organisation-icon">💻</div>
+
+                    <h3>Technology Mentorship</h3>
+
+                    <span class="organisation-tag">
+                        Digital Skills
+                    </span>
+
+                    <p>
+                        Explore guidance and learning resources
+                        for web development, software development,
+                        cybersecurity and technology careers.
+                    </p>
+
+                    <a href="https://www.freecodecamp.org/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="organisation-button">
+
+                        Explore Resources →
+
+                    </a>
+
+                </div>
+
+
+                <!-- CREATIVE MENTORSHIP -->
+
+                <div class="organisation-card">
+
+                    <div class="organisation-icon">🎨</div>
+
+                    <h3>Creative Mentorship</h3>
+
+                    <span class="organisation-tag">
+                        Creative Careers
+                    </span>
+
+                    <p>
+                        Discover learning resources for graphic design,
+                        video editing, digital marketing and content
+                        creation.
+                    </p>
+
+                    <a href="https://www.canva.com/designschool/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="organisation-button">
+
+                        Explore Resources →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOK A MENTOR -->
+    <section class="booking-section">
+
+        <div class="mentors-container">
+
+            <h2>Need Career Guidance?</h2>
+
+            <p>
+                Submit a mentorship request and tell us what
+                kind of guidance you need.
+            </p>
+
+            <button class="mentor-main-button"
+                    id="openBooking">
+
+                Request Mentorship
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING MODAL -->
+    <div class="booking-modal" id="bookingModal">
+
+        <div class="booking-content">
+
+            <button class="close-modal" id="closeBooking">
+                &times;
+            </button>
+
+            <h2>Mentorship Request</h2>
+
+            <p>Tell us a little about yourself.</p>
+
+            <form id="bookingForm">
+
+                <label for="studentName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your full name"
+                    required>
+
+
+                <label for="studentEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email"
+                    required>
+
+
+                <label for="mentorArea">Area of Interest</label>
+
+                <select id="mentorArea" required>
+
+                    <option value="">Select an area</option>
+
+                    <option>Web Development</option>
+                    <option>Graphic Design</option>
+                    <option>Digital Marketing</option>
+                    <option>Video Editing</option>
+                    <option>Cybersecurity</option>
+                    <option>Data Analytics</option>
+                    <option>Career Guidance</option>
+
+                </select>
+
+
+                <label for="mentorMessage">Your Message</label>
+
+                <textarea
+                    id="mentorMessage"
+                    placeholder="What guidance do you need?"
+                    required></textarea>
+
+
+                <button type="submit" class="mentor-main-button">
+                    Submit Request
+                </button>
+
+            </form>
+
+            <p id="bookingMessage"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="mentors-footer">
+
+        <div class="mentors-container">
+
+            <h3>SkillBridge<span>Naija.</span></h3>
+
+            <p>
+                Learn a digital skill. Get mentored. Get a job.
+            </p>
+
+            <p class="copyright">
+                © 2026 SkillBridge Naija. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../JS/mentors.js"></script>
+
+</body>
+</html>

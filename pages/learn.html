@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learn Digital Skills | SkillBridge Naija</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="../index.html" class="logo">
+                SkillBridge<span>Naija.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="../index.html">Home</a>
+
+                <a href="learn.html" class="active">Learn Skills</a>
+
+                <a href="mentors.html">Mentors</a>
+
+                <a href="jobs.html">Jobs</a>
+
+                <a href="stories.html">Success Stories</a>
+
+                <a href="Dashboard.html">Dashboard</a>
+
+                <a href="login.html">Login</a>
+
+                <a href="signup.html" class="nav-button">
+                    Get Started
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+
+    <section class="learn-hero">
+
+        <div class="container">
+
+            <span class="section-label">YOUR LEARNING JOURNEY</span>
+
+            <h1>Discover Skills.<br>
+                <span>Build Your Future.</span>
+            </h1>
+
+            <p>
+                Explore practical digital skills, learn from
+                experienced creators and prepare yourself
+                for new career opportunities.
+            </p>
+
+            <div class="learn-benefits">
+
+                <span>✓ Beginner Friendly</span>
+
+                <span>✓ Free Learning Resources</span>
+
+                <span>✓ Low Data Usage</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSE STATISTICS -->
+
+    <section class="course-stats">
+
+        <div class="container course-stats-grid">
+
+            <div>
+                <h2 id="totalCourses">10</h2>
+                <p>Available Courses</p>
+            </div>
+
+            <div>
+                <h2>2</h2>
+                <p>Learning Levels</p>
+            </div>
+
+            <div>
+                <h2>100%</h2>
+                <p>Self-Paced Learning</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSE SECTION -->
+
+    <section class="course-section section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">EXPLORE OUR COURSES</span>
+
+                <h2>Choose Your Digital Skill</h2>
+
+                <p>
+                    Select a course, study the materials
+                    and test what you have learned.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+
+            <div class="course-controls">
+
+                <input
+                    type="search"
+                    id="courseSearch"
+                    placeholder="Search for a skill..."
+                    aria-label="Search courses"
+                >
+
+                <select id="levelFilter" aria-label="Filter by level">
+
+                    <option value="all">All Levels</option>
+
+                    <option value="Beginner">Beginner</option>
+
+                    <option value="Intermediate">Intermediate</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- COURSE CARDS WILL APPEAR HERE -->
+
+            <div class="courses-grid" id="coursesGrid">
+
+            </div>
+
+
+            <p id="noCourses" class="no-courses" hidden>
+                No courses found. Try another search.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEARNING MESSAGE -->
+
+    <section class="learning-message">
+        <div class="container">
+
+            <h2>Your Future Starts With One Skill.</h2>
+
+            <p>
+                Don't wait for the perfect opportunity.
+                Start learning, keep practising and build
+                something valuable with your knowledge.
+            </p>
+
+            <a href="signup.html" class="btn btn-white">
+                Join SkillBridge →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUIZ MODAL -->
+
+    <div class="quiz-modal" id="quizModal" aria-hidden="true">
+
+        <div class="quiz-box" role="dialog"
+            aria-modal="true" aria-labelledby="quizTitle">
+
+            <button class="quiz-close" id="closeQuiz"
+                aria-label="Close quiz">×</button>
+
+            <h2 id="quizTitle">Course Quiz</h2>
+
+            <div id="quizContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <a href="../index.html" class="footer-logo">
+                    SkillBridge<span>Naija.</span>
+                </a>
+
+                <p>
+                    Empowering young Nigerians with digital
+                    skills, mentorship and career opportunities.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="../index.html">Home</a>
+
+                <a href="learn.html">Learn Skills</a>
+
+                <a href="mentors.html">Mentors</a>
+
+                <a href="jobs.html">Jobs</a>
+
+            </div>
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <a href="stories.html">Success Stories</a>
+
+                <a href="signup.html">Register</a>
+
+                <a href="login.html">Login</a>
+
+            </div>
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <a href="mailto:skillbridgenaija@example.com">
+                    Email Us
+                </a>
+
+                <a href="#">WhatsApp</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 SkillBridge Naija. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/courses.js"></script>
+
+</body>
+</html>
